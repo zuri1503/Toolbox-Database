@@ -15,6 +15,14 @@
     "FINGERPRINT": "realme/RMX5101IN/RE60B4L1:15/AP3A.240617.008/V.R4T2.26cec0e-80bb4e-80b757:user/release-keys",
     "PRODUCT": "RMX5101IN"
   },
+  "com.garena.ffvn": {
+    "BRAND": "realme",
+    "DEVICE": "RE60B4L1",
+    "MANUFACTURER": "realme",
+    "MODEL": "RMX5101",
+    "FINGERPRINT": "realme/RMX5101IN/RE60B4L1:15/AP3A.240617.008/V.R4T2.26cec0e-80bb4e-80b757:user/release-keys",
+    "PRODUCT": "RMX5101IN"
+  },
   "com.dts.freefiremax": {
     "BRAND": "realme",
     "DEVICE": "RE60B4L1",
