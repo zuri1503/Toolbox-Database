@@ -1,10 +1,14 @@
 {
+  "ID": "DP11.261030.003",
   "BRAND": "google",
-  "DEVICE": "kodiak",
-  "FINGERPRINT": "google/kodiak_beta/kodiak:17/DP11.261109.008.A1/17161117:user/release-keys",
+  "DEVICE": "bluejay",
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel 11 Pro XL",
-  "PRODUCT": "kodiak_beta",
-  "SECURITY_PATCH": "2026-11-05",
-  "DEVICE_INITIAL_SDK_INT": "37"
+  "FINGERPRINT": "google/bluejay_beta/bluejay:17/DP11.261030.003/16847878:user/release-keys",
+  "MODEL": "Pixel 6a",
+  "PRODUCT": "bluejay_beta",
+  "SECURITY_PATCH": "2026-10-05",
+  "DEVICE_INITIAL_SDK_INT": "32",
+  "TYPE": "user",
+  "TAG": "release-keys",
+  "RELEASE": "17"
 }
