@@ -1,2 +1,4 @@
 com.google.android.gms#
+com.google.android.gm#
 com.android.vending#
+com.android.chrome#
